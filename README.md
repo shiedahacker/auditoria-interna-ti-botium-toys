@@ -231,7 +231,7 @@ Este projeto permitiu aplicar conceitos relacionados a:
 
 A documentação completa da auditoria está disponível no arquivo abaixo:
 
-👉 **[📄 Visualizar Auditoria Interna de TI — Botium Toys](./documentos/Auditoria_Botium_Toys.pdf)**
+👉 **[📄 Visualizar Auditoria Interna de TI — Botium Toys](./documentos/Auditoria_Botium%20Toys.pdf)**
 
 ---
 
